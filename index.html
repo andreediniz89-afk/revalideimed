@@ -9,9 +9,10 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--navy:#04245c;--navy2:#062f73;--blue:#0b63e5;--sky:#38bdf8;--green:#16c784;--lime:#a3e635;--ink:#0b1f3a;--mut:#52657d;--bg:#f4f8fd;--card:#fff;--line:#dbe7f5;--red:#e5484d;--amber:#f59e0b;--pink:#ec4899;--gray:#64748b}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;overflow-x:hidden}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+html{scroll-behavior:smooth;overflow-x:clip;max-width:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;overflow-x:clip;max-width:100%;width:100%}
+img,svg{max-width:100%}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
 section{padding:72px 0}
 h1{font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.08;letter-spacing:-.02em}
 h2{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.15;letter-spacing:-.015em;margin-bottom:14px}
@@ -21,6 +22,8 @@ h3{font-size:1.12rem;margin-bottom:6px}
 .eyebrow{display:inline-block;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.74rem;color:var(--blue);background:#e3efff;border:1px solid #bcd6ff;padding:6px 12px;border-radius:999px;margin-bottom:16px}
 .topbar{background:rgba(4,36,92,.96);color:#fff}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px}
+.topinfo{display:flex;flex-wrap:wrap;gap:4px 18px;font-weight:800;font-size:.92rem;color:#d7e9ff;min-width:0}
+.topinfo span::before{content:'✓ ';color:var(--lime);font-weight:900}
 .logo{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.01em;font-size:clamp(1.55rem,4.5vw,2.15rem);line-height:1;color:#fff}
 .logo .mark{width:52px;height:52px;flex:none;border-radius:15px;background:linear-gradient(135deg,var(--green),var(--blue));display:flex;align-items:center;justify-content:center;font-size:1.9rem;font-weight:900;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.35)}
 .logo span{color:var(--lime)}
@@ -30,10 +33,10 @@ h3{font-size:1.12rem;margin-bottom:6px}
 .brandhero .brandname{font-size:clamp(2.7rem,7vw,4.4rem);font-weight:900;line-height:.95;letter-spacing:-.03em;color:#fff}
 .brandhero .brandname span{color:var(--lime)}
 .brandhero .brandsub{font-size:.82rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:#bcd6ff;margin-top:8px}
-@media(max-width:560px){.brandhero{gap:12px}.brandhero .mark{width:60px;height:60px;border-radius:18px;font-size:2.1rem}.logo .mark{width:44px;height:44px;border-radius:13px;font-size:1.6rem}}
-.topcta{background:#fff;color:var(--navy);font-weight:800;text-decoration:none;padding:10px 16px;border-radius:999px;white-space:nowrap;font-size:.92rem}
+@media(max-width:560px){.wrap{padding:0 16px}.topbar .wrap{gap:10px;padding-top:12px;padding-bottom:12px}.topinfo{font-size:.8rem;line-height:1.35;gap:2px 10px;flex:1 1 auto}.topinfo .hide-sm{display:none}.topcta{font-size:.82rem;padding:9px 12px;line-height:1.25}.brandhero{gap:12px}.brandhero .mark{width:54px;height:54px;border-radius:16px;font-size:1.9rem}.brandhero .brandname{font-size:clamp(2.05rem,10.5vw,2.6rem)}.brandhero .brandsub{font-size:.72rem;letter-spacing:.16em}.phone{width:min(330px,calc(100vw - 64px))}.chip{max-width:46vw;padding:10px 12px;font-size:.82rem}.chip1{left:0}.chip2{right:0}.cta{display:block;text-align:center;padding:16px 18px}}
+.topcta{background:#fff;color:var(--navy);font-weight:800;text-decoration:none;padding:10px 16px;border-radius:999px;font-size:.92rem;text-align:center;flex:none;max-width:100%}
 .topcta .p{color:var(--blue)}
-.hero{background:radial-gradient(900px 500px at 85% -10%,#0b63e5 0,transparent 55%),radial-gradient(700px 420px at -10% 110%,#0a7a5c 0,transparent 50%),linear-gradient(160deg,var(--navy),var(--navy2) 60%,#043a4a);color:#fff;padding:64px 0 84px}
+.hero{overflow-x:clip;background:radial-gradient(900px 500px at 85% -10%,#0b63e5 0,transparent 55%),radial-gradient(700px 420px at -10% 110%,#0a7a5c 0,transparent 50%),linear-gradient(160deg,var(--navy),var(--navy2) 60%,#043a4a);color:#fff;padding:64px 0 84px}
 .hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .hero .lead{color:#c9dcf7;margin:18px 0 22px}
 .checks{list-style:none;display:grid;gap:10px;margin-bottom:28px;font-weight:600}
@@ -206,13 +209,23 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
 @media(max-width:1080px){.phones{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.phones{grid-template-columns:1fr}.miniscreen{min-height:0}.shot{max-width:340px;margin:0 auto;width:100%}}
 
+
+/* ===== Correção mobile final: sem faixa branca lateral ===== */
+@media(max-width:560px){
+ .topbar .topcta{font-size:.82rem;padding:9px 12px;line-height:1.25}
+ .hero .phone{width:min(330px,calc(100vw - 64px))}
+ .hero .chip{max-width:46vw;padding:10px 12px;font-size:.82rem}
+ .hero .cta{display:block;text-align:center;padding:16px 18px}
+ .brandhero{min-width:0}.brandhero>div{min-width:0}
+ h1{font-size:clamp(1.95rem,9vw,2.4rem)}
+}
 </style>
 </head>
 <body>
 
 <header class="topbar"><div class="wrap">
-  <div class="logo"><span class="mark">R</span><span>Revalidei<span>Med</span><small>App de questões · Revalida</small></span></div>
-  <a class="topcta" href="#preco">Quero assinar <span class="p">→ por R$ 29,90/mês</span></a>
+  <div class="topinfo"><span>1.000 questões comentadas</span><span>180 flashcards</span><span class="hide-sm">Simulado de até 100</span></div>
+  <a class="topcta" href="#preco">Assinar <span class="p">→ R$ 29,90/mês</span></a>
 </div></header>
 
 <section class="hero"><div class="wrap"><div class="grid">
