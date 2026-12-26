@@ -43,7 +43,7 @@ h3{font-size:1.12rem;margin-bottom:6px}
 .checks li::before{content:"✓ ";color:var(--lime);font-weight:900}
 .cta{position:relative;display:inline-block;background:linear-gradient(90deg,var(--green),#0ea5a4);color:#fff;font-weight:900;font-size:1.08rem;text-decoration:none;padding:17px 30px;border-radius:16px;overflow:hidden;box-shadow:0 0 0 0 rgba(22,199,132,.55);animation:pulse 2.2s infinite}
 .cta .p{color:#bfe3ff}
-.cta::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 2.8s infinite}
+.cta::after{pointer-events:none;content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 2.8s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,199,132,.5)}70%{box-shadow:0 0 0 18px rgba(22,199,132,0)}100%{box-shadow:0 0 0 0 rgba(22,199,132,0)}}
 @keyframes shine{0%{left:-70%}55%,100%{left:130%}}
 @media(prefers-reduced-motion:reduce){.cta,.cta::after{animation:none}}
@@ -219,13 +219,13 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
  .brandhero{min-width:0}.brandhero>div{min-width:0}
  h1{font-size:clamp(1.95rem,9vw,2.4rem)}
 }
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px;margin:26px auto 0}.plan{background:#fff;border:2px solid #dbeafe;border-radius:24px;padding:26px 22px;text-align:center;box-shadow:0 18px 44px rgba(4,36,92,.12);position:relative}.plan.hot{border-color:#22c55e;transform:translateY(-8px)}.plan .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#22c55e;color:#fff;font-weight:900;font-size:.78rem;padding:6px 14px;border-radius:999px;white-space:nowrap}.plan h3{color:var(--navy);font-size:1.25rem}.plan .amt{font-size:2.25rem;font-weight:950;color:var(--navy);line-height:1.05;margin:12px 0 4px}.plan .per{color:var(--mut);font-weight:800}.plan .save{background:#dcfce7;color:#166534;font-weight:900;border-radius:999px;padding:7px 10px;margin:16px 0}.plan .cta{display:block;text-align:center}@media(max-width:760px){.plans{grid-template-columns:1fr}.plan.hot{transform:none}}</style>
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px;margin:26px auto 0}.plan{background:#fff;border:2px solid #dbeafe;border-radius:24px;padding:26px 22px;text-align:center;box-shadow:0 18px 44px rgba(4,36,92,.12);position:relative}.plan.hot{border-color:#22c55e;transform:translateY(-8px)}.plan .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#22c55e;color:#fff;font-weight:900;font-size:.78rem;padding:6px 14px;border-radius:999px;white-space:nowrap}.plan h3{color:var(--navy);font-size:1.25rem}.plan .amt{font-size:2.25rem;font-weight:950;color:var(--navy);line-height:1.05;margin:12px 0 4px}.plan .per{color:var(--mut);font-weight:800}.plan .save{background:#dcfce7;color:#166534;font-weight:900;border-radius:999px;padding:7px 10px;margin:16px 0}.plan .cta{display:block;text-align:center}@media(max-width:760px){.plans{grid-template-columns:1fr}.plan.hot{transform:none}}#preco{scroll-margin-top:16px}</style>
 </head>
 <body>
 
 <header class="topbar"><div class="wrap">
   <div class="topinfo"><span>1.000 questões comentadas</span><span>180 flashcards</span><span class="hide-sm">Simulado de até 100</span></div>
-  <a class="topcta" href="#preco">Assinar <span class="p">→ a partir de R$ 23,92/mês</span></a>
+  <a class="topcta" href="#preco" data-cta-planos>Assinar <span class="p">→ a partir de R$ 23,92/mês</span></a>
 </div></header>
 
 <section class="hero"><div class="wrap"><div class="grid">
@@ -240,7 +240,7 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
       <li>Simulado de até 100 questões, igual à prova real</li>
       <li>Gráfico azul/vermelho: onde você está bem e onde melhorar</li>
     </ul>
-    <a class="cta" href="#preco">Começar a treinar agora <span class="p">→ planos a partir de R$ 23,92/mês</span></a>
+    <a class="cta" href="#preco" data-cta-planos>Começar a treinar agora <span class="p">→ planos a partir de R$ 23,92/mês</span></a>
     <div class="seals"><span>Assinatura mensal</span><span>Cancele quando quiser</span><span>Modo escuro salvo</span></div>
   </div>
   <div class="phonewrap">
@@ -281,7 +281,7 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
     <div class="card"><div class="stepn">3</div><h3>Você confirma</h3><p>Acertou o flashcard? Confirma na questão do tema, com comentário focado na conduta correta.</p></div>
     <div class="card"><div class="stepn">4</div><h3>O gráfico decide</h3><p>A Rota de Hoje monta sua missão de ~15 min com os 6 temas prioritários — e o porquê de cada um.</p></div>
   </div>
-  <div class="ctablock"><a class="cta" href="#preco">Quero fechar minhas lacunas <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
+  <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Quero fechar minhas lacunas <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
 </div></section>
 
 <section><div class="wrap">
@@ -291,10 +291,10 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
       <h2>Tudo organizado em <span class="hb">5 áreas claras</span></h2>
       <p class="lead">Toque e veja como cada parte funciona. Sem bagunça: você abre, treina e sabe onde está.</p>
       <div class="tourbtns" id="tourbtns">
-        <button class="tourbtn on" data-screen="questoes"><b>🎯 Questões</b><span>Treino geral ou por área, correção imediata com comentário</span></button>
-        <button class="tourbtn" data-screen="flash"><b>🃏 Flashcards</b><span>180 cards com revisão espaçada: 1 → 3 → 7 → 15 → 30 dias</span></button>
-        <button class="tourbtn" data-screen="simulado"><b>⏱️ Simulado</b><span>10, 20, 40 ou 100 questões cronometradas</span></button>
-        <button class="tourbtn" data-screen="desempenho"><b>📊 Desempenho</b><span>Gráficos azul/vermelho e evolução do seu acerto</span></button>
+        <button type="button" class="tourbtn on" data-screen="questoes"><b>🎯 Questões</b><span>Treino geral ou por área, correção imediata com comentário</span></button>
+        <button type="button" class="tourbtn" data-screen="flash"><b>🃏 Flashcards</b><span>180 cards com revisão espaçada: 1 → 3 → 7 → 15 → 30 dias</span></button>
+        <button type="button" class="tourbtn" data-screen="simulado"><b>⏱️ Simulado</b><span>10, 20, 40 ou 100 questões cronometradas</span></button>
+        <button type="button" class="tourbtn" data-screen="desempenho"><b>📊 Desempenho</b><span>Gráficos azul/vermelho e evolução do seu acerto</span></button>
       </div>
     </div>
     <div class="phonewrap"><div class="phone" style="transform:rotate(-2deg)"><div class="screen">
@@ -311,10 +311,10 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
   <h2>O app inteiro, <span class="hb">tela por tela</span> — antes de assinar</h2>
   <p class="lead">Nada de promessa vaga: estas são as telas que você vai usar todo dia. Início com sua rota, questões comentadas, flashcards, simulado de prova real, gráficos e modo escuro.</p>
   <div class="filters" id="shot-filters" role="group" aria-label="Filtrar telas do app">
-    <button class="filterbtn on" data-filter="todas">Todas as telas</button>
-    <button class="filterbtn" data-filter="estudo">📖 Estudo diário</button>
-    <button class="filterbtn" data-filter="prova">⏱️ Prova</button>
-    <button class="filterbtn" data-filter="progresso">📊 Progresso</button>
+    <button type="button" class="filterbtn on" data-filter="todas">Todas as telas</button>
+    <button type="button" class="filterbtn" data-filter="estudo">📖 Estudo diário</button>
+    <button type="button" class="filterbtn" data-filter="prova">⏱️ Prova</button>
+    <button type="button" class="filterbtn" data-filter="progresso">📊 Progresso</button>
   </div>
   <div class="phones">
       <article class="shot" data-cat="estudo">
@@ -488,7 +488,7 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
       </article>
   </div>
   <p class="example-note">Telas ilustrativas do app com dados de exemplo (respondidas, % de acerto e rota) para você visualizar como fica o seu painel.</p>
-  <div class="ctablock"><a class="cta" href="#preco">Quero usar esse app <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
+  <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Quero usar esse app <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
 </div></section>
 
 <section style="background:#fff"><div class="wrap">
@@ -539,10 +539,10 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
       <h2>Do treino rápido à <span class="hb">prova real de 100 questões</span></h2>
       <p class="lead">Cronômetro no ritmo da prova (3 min por questão), grade de navegação, resultado por área e revisão comentada completa no final.</p>
       <div class="simbtns" id="simbtns">
-        <button class="simbtn" data-n="10" data-t="30 min">10 questões</button>
-        <button class="simbtn" data-n="20" data-t="1 hora">20 questões</button>
-        <button class="simbtn" data-n="40" data-t="2 horas">40 questões</button>
-        <button class="simbtn on" data-n="100" data-t="5 horas">100 · prova real</button>
+        <button type="button" class="simbtn" data-n="10" data-t="30 min">10 questões</button>
+        <button type="button" class="simbtn" data-n="20" data-t="1 hora">20 questões</button>
+        <button type="button" class="simbtn" data-n="40" data-t="2 horas">40 questões</button>
+        <button type="button" class="simbtn on" data-n="100" data-t="5 horas">100 · prova real</button>
       </div>
       <div class="simout" id="simout"></div>
     </div>
@@ -552,7 +552,7 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
       <div class="card"><div class="ico">📱</div><h3>Feito para o celular</h3><p>Treine no ônibus, no plantão, na fila: questão, flashcard e gráfico a um toque.</p></div>
     </div>
   </div>
-  <div class="ctablock"><a class="cta" href="#preco">Quero treinar assim <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
+  <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Quero treinar assim <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
 </div></section>
 
 <section class="dark"><div class="wrap">
@@ -614,7 +614,7 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
     <details><summary>Posso cancelar quando quiser?</summary><p>Pode. Você escolhe mensal (R$ 29,90), trimestral (R$ 80,73) ou semestral (R$ 143,52), sem fidelidade: você cancela quando quiser e mantém o acesso até o fim do período já pago.</p></details>
     <details><summary>O app substitui o material dos 60 temas?</summary><p>Ele é o treino perfeito ao lado do material: o PDF aprofunda a conduta de cada tema e o app transforma isso em questão, flashcard e revisão diária pelo Fecha-Lacuna.</p></details>
   </div>
-  <div class="ctablock"><a class="cta" href="#preco">Começar agora <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
+  <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Começar agora <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
 </div></section>
 
 <footer><div class="wrap">
@@ -662,6 +662,13 @@ document.querySelectorAll('#shot-filters .filterbtn').forEach(b=>b.addEventListe
 const gradeDemo=document.getElementById('grade-demo');
 if(gradeDemo){for(let i=1;i<=40;i++){const el=document.createElement('i');el.textContent=i;
   el.className=i<37?'done':i===37?'now':(i===39?'flag':'');gradeDemo.appendChild(el);}}
+
+// Todos os CTAs de venda levam à seção de planos (fallback p/ rolagem no celular)
+document.querySelectorAll('a[href="#preco"]').forEach(a=>a.addEventListener('click',e=>{
+  const alvo=document.getElementById('preco');if(!alvo)return;
+  e.preventDefault();alvo.scrollIntoView({behavior:'smooth',block:'start'});
+  history.replaceState(null,'','#preco');
+}));
 </script>
 </body>
 </html>
