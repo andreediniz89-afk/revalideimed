@@ -13,7 +13,7 @@ html{scroll-behavior:smooth;overflow-x:clip;max-width:100%}
 body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;overflow-x:clip;max-width:100%;width:100%}
 img,svg{max-width:100%}
 .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
+section{padding:52px 0}
 h1{font-size:clamp(2.1rem,5.2vw,3.6rem);line-height:1.08;letter-spacing:-.02em}
 h2{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.15;letter-spacing:-.015em;margin-bottom:14px}
 h3{font-size:1.12rem;margin-bottom:6px}
@@ -284,38 +284,10 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
   <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Quero fechar minhas lacunas <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="tourgrid">
-    <div>
-      <span class="eyebrow">Por dentro do app</span>
-      <h2>Tudo organizado em <span class="hb">5 áreas claras</span></h2>
-      <p class="lead">Toque e veja como cada parte funciona. Sem bagunça: você abre, treina e sabe onde está.</p>
-      <div class="tourbtns" id="tourbtns">
-        <button type="button" class="tourbtn on" data-screen="questoes"><b>🎯 Questões</b><span>Treino geral ou por área, correção imediata com comentário</span></button>
-        <button type="button" class="tourbtn" data-screen="flash"><b>🃏 Flashcards</b><span>180 cards com revisão espaçada: 1 → 3 → 7 → 15 → 30 dias</span></button>
-        <button type="button" class="tourbtn" data-screen="simulado"><b>⏱️ Simulado</b><span>10, 20, 40 ou 100 questões cronometradas</span></button>
-        <button type="button" class="tourbtn" data-screen="desempenho"><b>📊 Desempenho</b><span>Gráficos azul/vermelho e evolução do seu acerto</span></button>
-      </div>
-    </div>
-    <div class="phonewrap"><div class="phone" style="transform:rotate(-2deg)"><div class="screen">
-      <div class="appbar"><b>RevalideiMed</b><small id="tour-sub">Treino por área</small></div>
-      <div class="tabs"><span>Início</span><span class="on" id="tour-tab">Questões</span><span>Flashcards</span><span>Simulado</span><span>Desempenho</span></div>
-      <div class="appbody" id="tour-body"></div>
-    </div></div></div>
-  </div>
-</div></section>
-
-
 <section class="showcase" id="por-dentro"><div class="wrap">
   <span class="eyebrow">Veja por dentro</span>
   <h2>O app inteiro, <span class="hb">tela por tela</span> — antes de assinar</h2>
   <p class="lead">Nada de promessa vaga: estas são as telas que você vai usar todo dia. Início com sua rota, questões comentadas, flashcards, simulado de prova real, gráficos e modo escuro.</p>
-  <div class="filters" id="shot-filters" role="group" aria-label="Filtrar telas do app">
-    <button type="button" class="filterbtn on" data-filter="todas">Todas as telas</button>
-    <button type="button" class="filterbtn" data-filter="estudo">📖 Estudo diário</button>
-    <button type="button" class="filterbtn" data-filter="prova">⏱️ Prova</button>
-    <button type="button" class="filterbtn" data-filter="progresso">📊 Progresso</button>
-  </div>
   <div class="phones">
       <article class="shot" data-cat="estudo">
         <div class="miniphone"><div class="miniscreen">
@@ -359,23 +331,6 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
 </div>
         </div></div>
         <div class="caption"><h3>🎯 Questões — comentário em todas, na hora</h3><ul><li>1.000 questões só do Revalida, por área ou misturadas</li><li>Correção imediata: você vê o acerto e o porquê</li><li>Comentário focado na conduta correta, direto ao ponto</li></ul></div>
-      </article>
-      <article class="shot" data-cat="estudo">
-        <div class="miniphone"><div class="miniscreen">
-          <div class="miniappbar"><b>RevalideiMed</b><small>Revisão de hoje · 14 de 20 cards</small></div>
-          <div class="minitabs"><span class="">Início</span><span class="">Questões</span><span class="on">Flashcards</span><span class="">Simulado</span><span class="">Desempenho</span></div>
-          <div class="minibody">
-  <div class="minibar"><i style="width:70%;background:linear-gradient(90deg,var(--blue),var(--sky))"></i></div>
-  <div class="flashmini"><small>Dengue · Ponto de atenção</small><p>Qual é a conduta/decisão correta que você deve lembrar neste tema?</p><small style="margin-top:12px">👆 Toque para virar</small></div>
-  <div class="flashmini flashback"><small>Lembre assim</small><p style="font-size:.95rem">✅ Dengue se classifica A–D e a hidratação segue o grupo; gestante já é Grupo B.</p></div>
-  <div class="knowbtns"><span class="know-no">🔁 Ainda não sei</span><span class="know-yes">✅ Sei</span></div>
-  <div class="minicard"><p><b>Revisão espaçada</b></p>
-    <div class="spaced"><b>1d</b><i></i><b>3d</b><i></i><b>7d</b><i></i><b>15d</b><i></i><b>30d</b></div>
-    <p style="color:var(--mut)">“Sei” agenda a próxima revisão. “Ainda não sei” volta hoje e amanhã.</p>
-  </div>
-</div>
-        </div></div>
-        <div class="caption"><h3>🃏 Flashcards — 180 cards dos 60 temas</h3><ul><li>3 por tema: Reconhecer, Conduta-chave e Ponto de atenção</li><li>Sempre a conduta certa primeiro — sem decorar o contrário</li><li>Revisão espaçada de 1 até 30 dias, automática</li></ul></div>
       </article>
       <article class="shot" data-cat="prova">
         <div class="miniphone"><div class="miniscreen">
@@ -428,150 +383,9 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
         </div></div>
         <div class="caption"><h3>📊 Desempenho — azul bem, vermelho melhorar</h3><ul><li>Gráfico por área com meta de 70%, sem achismo</li><li>Evolução do seu acerto resposta a resposta</li><li>O app aponta a prioridade e leva você ao treino</li></ul></div>
       </article>
-      <article class="shot" data-cat="progresso">
-        <div class="miniphone"><div class="miniscreen">
-          <div class="miniappbar"><b>RevalideiMed</b><small>Mapa dos 60 temas que mais caem</small></div>
-          <div class="minitabs"><span class="">Início</span><span class="">Questões</span><span class="">Flashcards</span><span class="">Simulado</span><span class="on">Desempenho</span></div>
-          <div class="minibody">
-  <div class="minicard"><p><b>Mapa de calor dos 60 temas</b></p>
-    <div class="heatmini"><i style="background:#16c784">1</i><i style="background:#16c784">2</i><i style="background:#16c784">3</i><i style="background:#16c784">4</i><i style="background:#16c784">5</i><i style="background:#16c784">6</i><i style="background:#16c784">7</i><i style="background:#16c784">8</i><i style="background:#16c784">9</i><i style="background:#16c784">10</i><i style="background:#16c784">11</i><i style="background:#16c784">12</i><i style="background:#16c784">13</i><i style="background:#16c784">14</i><i style="background:#16c784">15</i><i style="background:#16c784">16</i><i style="background:#16c784">17</i><i style="background:#16c784">18</i><i style="background:#16c784">19</i><i style="background:#16c784">20</i><i style="background:#16c784">21</i><i style="background:#16c784">22</i><i style="background:#0b63e5">23</i><i style="background:#0b63e5">24</i><i style="background:#0b63e5">25</i><i style="background:#0b63e5">26</i><i style="background:#0b63e5">27</i><i style="background:#0b63e5">28</i><i style="background:#0b63e5">29</i><i style="background:#0b63e5">30</i><i style="background:#0b63e5">31</i><i style="background:#0b63e5">32</i><i style="background:#0b63e5">33</i><i style="background:#0b63e5">34</i><i style="background:#0b63e5">35</i><i style="background:#0b63e5">36</i><i style="background:#0b63e5">37</i><i style="background:#0b63e5">38</i><i style="background:#e5484d">39</i><i style="background:#e5484d">40</i><i style="background:#e5484d">41</i><i style="background:#e5484d">42</i><i style="background:#e5484d">43</i><i style="background:#e5484d">44</i><i style="background:#e5484d">45</i><i style="background:#e5484d">46</i><i style="background:#e5484d">47</i><i style="background:#e5484d">48</i><i style="background:#cbd5e1">49</i><i style="background:#cbd5e1">50</i><i style="background:#cbd5e1">51</i><i style="background:#cbd5e1">52</i><i style="background:#cbd5e1">53</i><i style="background:#cbd5e1">54</i><i style="background:#cbd5e1">55</i><i style="background:#cbd5e1">56</i><i style="background:#cbd5e1">57</i><i style="background:#cbd5e1">58</i><i style="background:#cbd5e1">59</i><i style="background:#cbd5e1">60</i></div>
-    <p style="color:var(--mut);font-size:.8rem">🟢 dominado · 🔵 em progresso · 🔴 lacuna · ⚪ não visto</p>
-  </div>
-  <div class="rowitem"><div><b>🟢 22 dominados</b><small>Questão certa + flashcards “sei”</small></div><span class="pill green">37%</span></div>
-  <div class="rowitem"><div><b>🔴 10 lacunas</b><small>Entram na sua Rota de Hoje</small></div><span class="pill red">Fechar</span></div>
-  <div class="minicard"><span class="badge">FECHA-LACUNA</span>
-    <p><b>Errou → vira flashcard → confirma na questão → o gráfico decide a próxima rota.</b></p>
-  </div>
-  <span class="minibtn blue">Ver minha rota de hoje →</span>
-</div>
-        </div></div>
-        <div class="caption"><h3>🗺️ Mapa de calor — pinte os 60 temas de verde</h3><ul><li>Cada número é um tema que mais cai na prova</li><li>Toque no tema e abra os flashcards dele</li><li>A meta visual que faz você voltar todo dia</li></ul></div>
-      </article>
-      <article class="shot" data-cat="estudo">
-        <div class="miniphone"><div class="miniscreen">
-          <div class="miniappbar"><b>RevalideiMed</b><small>Treino por área · seu acerto em cada uma</small></div>
-          <div class="minitabs"><span class="">Início</span><span class="on">Questões</span><span class="">Flashcards</span><span class="">Simulado</span><span class="">Desempenho</span></div>
-          <div class="minibody">
-  <div class="rowitem"><div><b>🔵 Clínica Médica</b><small>249 questões · 82% de acerto</small></div><span class="pill blue">Indo bem</span></div>
-  <div class="rowitem"><div><b>🌸 Ginecologia e Obstetrícia</b><small>209 questões · 74% de acerto</small></div><span class="pill blue">Indo bem</span></div>
-  <div class="rowitem"><div><b>🟡 Pediatria</b><small>201 questões · 58% de acerto</small></div><span class="pill red">Melhorar</span></div>
-  <div class="rowitem"><div><b>⚪ Preventiva / Social</b><small>172 questões · 46% de acerto</small></div><span class="pill red">Melhorar</span></div>
-  <div class="rowitem"><div><b>🟢 Cirurgia</b><small>171 questões · 71% de acerto</small></div><span class="pill blue">Indo bem</span></div>
-  <div class="minicard"><p><b>Ou treine tudo misturado</b></p>
-    <p style="color:var(--mut)">Treino geral embaralha as 5 áreas — como a banca faz. Questões anuladas vêm sinalizadas e ficam fora do simulado.</p>
-  </div>
-  <span class="minibtn">Treinar agora →</span>
-</div>
-        </div></div>
-        <div class="caption"><h3>📚 As 5 grandes áreas, organizadas</h3><ul><li>Banco completo das últimas edições do Revalida</li><li>Você enxerga o acerto de cada área antes de treinar</li><li>Anuladas sinalizadas, sem gabarito para decorar</li></ul></div>
-      </article>
-      <article class="shot" data-cat="progresso">
-        <div class="miniphone"><div class="miniscreen darkmini">
-          <div class="miniappbar"><b>RevalideiMed</b><small>Modo escuro · dados salvos na conta</small></div>
-          <div class="minitabs"><span class="on">Início</span><span class="">Questões</span><span class="">Flashcards</span><span class="">Simulado</span><span class="">Desempenho</span></div>
-          <div class="minibody">
-  <div class="toggle"><span>🌙 Tema escuro</span><span class="switch" aria-hidden="true"></span></div>
-  <div class="minicard">
-    <span class="badge">DENGUE · CLÍNICA</span>
-    <p><b>Gestante com dengue, sem sinais de alarme: qual é o grupo?</b></p>
-  </div>
-  <div class="minalt">A) Grupo A — casa, hidratação oral</div>
-  <div class="minalt ok">B) Grupo B — observação supervisionada ✓</div>
-  <div class="minalt">C) Grupo C — expansão rápida</div>
-  <div class="minicomment"><b>Comentário:</b> gestante já é Grupo B automaticamente.</div>
-  <div class="minicard"><p><b>👤 Minha conta</b></p>
-    <p style="color:#a9c2e4">Respostas, gráficos, flashcards e tema escuro salvos. Saiu e entrou de novo: está tudo lá.</p>
-  </div>
-</div>
-        </div></div>
-        <div class="caption"><h3>🌙 Modo escuro que fica salvo</h3><ul><li>Confortável para estudar à noite, sem tela branca</li><li>Sua escolha de tema permanece na conta</li><li>Progresso salvo: feche e continue de onde parou</li></ul></div>
-      </article>
   </div>
   <p class="example-note">Telas ilustrativas do app com dados de exemplo (respondidas, % de acerto e rota) para você visualizar como fica o seu painel.</p>
   <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Quero usar esse app <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
-</div></section>
-
-<section style="background:#fff"><div class="wrap">
-  <span class="eyebrow">Banco completo</span>
-  <h2>As 5 grandes áreas, <span class="hb">cobertas de verdade</span></h2>
-  <p class="lead">Questões das últimas edições do Revalida, comentadas uma a uma com foco na conduta correta. Questões anuladas vêm sinalizadas e ficam fora do simulado.</p>
-  <div class="areas">
-    <div class="area" style="background:linear-gradient(160deg,#0b63e5,#04245c)"><b>249</b><span>Clínica Médica</span></div>
-    <div class="area" style="background:linear-gradient(160deg,#ec4899,#9d2364)"><b>209</b><span>Ginecologia e Obstetrícia</span></div>
-    <div class="area" style="background:linear-gradient(160deg,#f59e0b,#b45309)"><b>201</b><span>Pediatria</span></div>
-    <div class="area" style="background:linear-gradient(160deg,#64748b,#334155)"><b>172</b><span>Preventiva / Social</span></div>
-    <div class="area" style="background:linear-gradient(160deg,#16a34a,#065f46)"><b>171</b><span>Cirurgia</span></div>
-  </div>
-</div></section>
-
-<section><div class="wrap center">
-  <span class="eyebrow">Flashcards</span>
-  <h2>180 flashcards que ensinam <span class="hg">a conduta certa</span></h2>
-  <p class="lead">3 cards por tema — Reconhecer, Conduta-chave e Ponto de atenção — sempre começando pelo que você deve lembrar, sem decorar o contrário. Toque no card para virar:</p>
-  <div class="flipwrap"><div class="flip" id="flip" role="button" aria-label="Virar flashcard" tabindex="0">
-    <div class="face front"><small>Dengue · Ponto de atenção</small><p>Qual é a conduta/decisão correta que você deve lembrar neste tema?</p></div>
-    <div class="face back"><small style="color:var(--green)">Lembre assim</small><p style="font-size:1.05rem">✅ Dengue se classifica A–D e a hidratação segue o grupo; gestante, &gt;65 anos, &lt;24 meses ou comorbidade já é <b>Grupo B</b>.</p><p style="font-size:.95rem;color:var(--mut)">⚠️ Atenção: não classifique gestante como Grupo A só porque não há sinal de alarme.</p></div>
-  </div></div>
-  <p class="hint">👆 Toque para virar · “Sei / Ainda não sei” agenda a próxima revisão</p>
-</div></section>
-
-<section style="background:#fff"><div class="wrap center">
-  <span class="eyebrow">Desempenho</span>
-  <h2>Azul: você está indo bem. <span style="color:var(--red)">Vermelho: precisa melhorar.</span></h2>
-  <p class="lead">Meta de 70% por área, evolução resposta a resposta e prioridade de revisão automática. Exemplo de como fica:</p>
-  <div class="bars" id="bars">
-    <div class="bar-row"><span>Clínica</span><div class="track"><div class="fill blue" data-w="82"></div></div><span class="tag blue">82% · Indo bem</span></div>
-    <div class="bar-row"><span>GO</span><div class="track"><div class="fill blue" data-w="74"></div></div><span class="tag blue">74% · Indo bem</span></div>
-    <div class="bar-row"><span>Pediatria</span><div class="track"><div class="fill red" data-w="58"></div></div><span class="tag red">58% · Melhorar</span></div>
-    <div class="bar-row"><span>Cirurgia</span><div class="track"><div class="fill blue" data-w="71"></div></div><span class="tag blue">71% · Indo bem</span></div>
-    <div class="bar-row"><span>Preventiva</span><div class="track"><div class="fill red" data-w="46"></div></div><span class="tag red">46% · Melhorar</span></div>
-    <p style="color:var(--mut);font-weight:700;margin-top:14px">🎯 Prioridade de revisão: Preventiva — botão direto para treinar a área agora.</p>
-  </div>
-  <h3 style="margin-top:44px">Mapa de calor dos 60 temas</h3>
-  <p class="lead">🟢 dominado · 🔵 em progresso · 🔴 lacuna · ⚪ não visto. A meta é pintar o mapa de verde, tema a tema.</p>
-  <div class="heat" id="heat"></div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="tourgrid">
-    <div>
-      <span class="eyebrow">Simulado</span>
-      <h2>Do treino rápido à <span class="hb">prova real de 100 questões</span></h2>
-      <p class="lead">Cronômetro no ritmo da prova (3 min por questão), grade de navegação, resultado por área e revisão comentada completa no final.</p>
-      <div class="simbtns" id="simbtns">
-        <button type="button" class="simbtn" data-n="10" data-t="30 min">10 questões</button>
-        <button type="button" class="simbtn" data-n="20" data-t="1 hora">20 questões</button>
-        <button type="button" class="simbtn" data-n="40" data-t="2 horas">40 questões</button>
-        <button type="button" class="simbtn on" data-n="100" data-t="5 horas">100 · prova real</button>
-      </div>
-      <div class="simout" id="simout"></div>
-    </div>
-    <div class="cards" style="grid-template-columns:1fr;margin-top:0">
-      <div class="card"><div class="ico">🌙</div><h3>Modo escuro que fica salvo</h3><p>Escolheu o tema escuro, ele permanece — ao sair e entrar de novo, seus dados e seu tema voltam do mesmo jeito.</p></div>
-      <div class="card"><div class="ico">🧭</div><h3>Rota de Hoje em ~15 min</h3><p>6 temas prioritários por dia, cada um com o motivo explícito: “você errou esta questão · Preventiva está no vermelho”.</p></div>
-      <div class="card"><div class="ico">📱</div><h3>Feito para o celular</h3><p>Treine no ônibus, no plantão, na fila: questão, flashcard e gráfico a um toque.</p></div>
-    </div>
-  </div>
-  <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Quero treinar assim <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
-</div></section>
-
-<section class="dark"><div class="wrap">
-  <span class="eyebrow">Por que este app</span>
-  <h2>Volume qualquer um vende. <span class="hg">Ciclo fechado, só aqui.</span></h2>
-  <div class="vs">
-    <div class="card"><h3>Apps comuns de questões</h3><ul>
-      <li>✕ Banco gigante, sem direção: você escolhe no escuro</li>
-      <li>✕ Flashcard separado da questão</li>
-      <li>✕ Errou, e ninguém te mostra o que revisar</li>
-      <li>✕ Gráfico que não muda seu plano</li>
-    </ul></div>
-    <div class="card"><h3>RevalideiMed Questões</h3><ul>
-      <li>✓ 1.000 questões comentadas só do Revalida</li>
-      <li>✓ Erro vira flashcard do tema fraco (Fecha-Lacuna)</li>
-      <li>✓ Rota de Hoje monta sua revisão de 15 min</li>
-      <li>✓ Gráfico azul/vermelho decide a próxima rota</li>
-    </ul></div>
-  </div>
 </div></section>
 
 <section id="preco"><div class="wrap">
@@ -609,10 +423,7 @@ footer{background:#031a42;color:#a9c2e4;padding:38px 0;font-size:.9rem;text-alig
   <div class="faq" style="text-align:left">
     <details><summary>As questões são só do Revalida?</summary><p>Sim — somente questões do Revalida, das últimas edições, todas comentadas com foco na conduta correta. Questões anuladas vêm sinalizadas, sem gabarito para decorar, e ficam fora do simulado.</p></details>
     <details><summary>O simulado de 100 é igual à prova?</summary><p>É o modo prova real: 100 questões em 5 horas (3 min por questão), sorteadas entre as 5 grandes áreas, com resultado por área e revisão comentada ao final. Também há simulados de 10, 20 e 40.</p></details>
-    <details><summary>Como funcionam os flashcards?</summary><p>São 180 cards dos 60 temas que mais caem — Reconhecer, Conduta-chave e Ponto de atenção. Você marca “Sei” ou “Ainda não sei” e o app agenda a revisão espaçada (1, 3, 7, 15 e 30 dias).</p></details>
-    <details><summary>Meus dados ficam salvos?</summary><p>Sim: respostas, gráficos, flashcards e o tema claro/escuro ficam salvos na sua conta. Saiu e entrou de novo, está tudo lá — inclusive o modo escuro.</p></details>
     <details><summary>Posso cancelar quando quiser?</summary><p>Pode. Você escolhe mensal (R$ 29,90), trimestral (R$ 80,73) ou semestral (R$ 143,52), sem fidelidade: você cancela quando quiser e mantém o acesso até o fim do período já pago.</p></details>
-    <details><summary>O app substitui o material dos 60 temas?</summary><p>Ele é o treino perfeito ao lado do material: o PDF aprofunda a conduta de cada tema e o app transforma isso em questão, flashcard e revisão diária pelo Fecha-Lacuna.</p></details>
   </div>
   <div class="ctablock"><a class="cta" href="#preco" data-cta-planos>Começar agora <span class="p">→ planos a partir de R$ 23,92/mês</span></a></div>
 </div></section>
@@ -628,30 +439,6 @@ document.querySelectorAll('[data-count]').forEach(el=>{
   const target=+el.dataset.count;let cur=0;const step=Math.max(1,Math.round(target/45));
   const iv=setInterval(()=>{cur+=step;if(cur>=target){cur=target;clearInterval(iv)}el.textContent=fmt(cur)},28);
 });
-const screens={
- questoes:{sub:'Treino por área',tab:'Questões',html:'<div class="qcard"><span class="badge">CLÍNICA · 249 QUESTÕES</span><p><b>Treino por área com correção imediata</b></p><div class="alt ok">✓ Comentário em toda questão</div><div class="alt">% de acerto de cada área na tela</div><div class="alt">Anuladas sinalizadas, fora do simulado</div></div>'},
- flash:{sub:'Revisão de hoje · até 20 cards',tab:'Flashcards',html:'<div class="qcard" style="background:linear-gradient(150deg,#04245c,#0b63e5);color:#fff;border:none"><span class="badge" style="background:rgba(255,255,255,.18);color:#fff">CONDUTA-CHAVE</span><p><b>Pré-eclâmpsia grave: qual é a conduta imediata?</b></p><p style="margin-top:14px;color:#bfe3ff;font-weight:700">Toque para virar · 🔁 Ainda não sei · ✅ Sei</p></div><div class="comment"><b>Revisão espaçada:</b> 1 → 3 → 7 → 15 → 30 dias.</div>'},
- simulado:{sub:'Modo prova real',tab:'Simulado',html:'<div class="qcard"><span class="badge">SIMULADO · 100 QUESTÕES</span><p style="font-size:2rem;font-weight:900;color:#04245c">4:59:32</p><p><b>Questão 1 de 100</b> · grade de navegação</p><div class="alt">10 · 20 · 40 · 100 questões</div><div class="alt ok">Resultado por área + revisão comentada</div></div>'},
- desempenho:{sub:'Meu desempenho',tab:'Desempenho',html:'<div class="qcard"><span class="badge">META 70%</span><p><b>Clínica 82%</b></p><div class="track" style="margin:8px 0 14px"><div class="fill blue" style="width:82%"></div></div><p><b>Preventiva 46%</b></p><div class="track" style="margin:8px 0"><div class="fill red" style="width:46%"></div></div><div class="comment">🎯 Prioridade: treinar Preventiva agora.</div></div>'}
-};
-const body=document.getElementById('tour-body'),sub=document.getElementById('tour-sub'),tab=document.getElementById('tour-tab');
-function show(k){body.innerHTML=screens[k].html;sub.textContent=screens[k].sub;tab.textContent=screens[k].tab;
- document.querySelectorAll('.tourbtn').forEach(b=>b.classList.toggle('on',b.dataset.screen===k));}
-document.querySelectorAll('.tourbtn').forEach(b=>b.addEventListener('click',()=>show(b.dataset.screen)));
-show('questoes');
-const flip=document.getElementById('flip');
-flip.addEventListener('click',()=>flip.classList.toggle('flipped'));
-flip.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip.classList.toggle('flipped')}});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.35});
-io.observe(document.getElementById('bars'));
-const heat=document.getElementById('heat');
-const states=['#16c784','#0b63e5','#e5484d','#cbd5e1'];
-for(let i=1;i<=60;i++){const c=i<=22?0:i<=38?1:i<=48?2:3;const el=document.createElement('i');el.style.background=states[c];el.textContent=i;heat.appendChild(el);}
-const simout=document.getElementById('simout');
-function sim(n,t){simout.innerHTML='<b>'+n+' questões</b> · '+t+' de prova<br><span style="color:var(--mut)">Sorteio equilibrado entre as 5 áreas, sem repetir questão, com revisão comentada no final.</span>';}
-document.querySelectorAll('.simbtn').forEach(b=>b.addEventListener('click',()=>{
- document.querySelectorAll('.simbtn').forEach(x=>x.classList.toggle('on',x===b));sim(b.dataset.n,b.dataset.t);}));
-sim(100,'5 horas');
 
 // Vitrine: filtro de telas + grade do simulado
 document.querySelectorAll('#shot-filters .filterbtn').forEach(b=>b.addEventListener('click',()=>{
